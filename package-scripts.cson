@@ -1,5 +1,5 @@
   'postinstall': '
-    rimraf node_modules/@types/glob
+    rimraf node_modules/@types/glob || echo ok
   '
 
   'cson2json': '
@@ -9,6 +9,19 @@
     sed -E "s/#ECMASCRIPT#/es8-es2017/g" package-scripts-build.cson >> tmp-build.cson &&
     json -I -f package.json -e "this.scripts=$(cat package-scripts.cson tmp-build.cson | node node_modules/.bin/cson2json)" &&
     rimraf tmp-build.cson
+  '
+
+  'taze:minor': '
+    npm exec --no --offline --cache /tmp/empty-npm-cache -- taze --maturity-period 3 --fail-on-outdated --all --force --include-locked --concurrency 10 --loglevel debug --cwd .
+  '
+  'taze:major': '
+    npm exec --no --offline --cache /tmp/empty-npm-cache -- taze major --maturity-period 3 --fail-on-outdated --all --force --include-locked --concurrency 10 --loglevel debug --cwd .
+  '
+  'taze': '
+    npm run taze:minor ; npm run taze:major
+  '
+  'npmi': '
+    sfw --verbose npm install --ignore-scripts --min-release-age=3 --allow-git=root --foreground-scripts
   '
 
   'copydist': '
@@ -131,6 +144,8 @@
       "!**/*.jpeg"
       "!**/*.png"
       "!**/*.log"
+      "!.vera/**/*"
+      "!.flox/**/*"
   '
 
   'lint:typescript:full': '
@@ -192,11 +207,11 @@
   '
 
   'cli-debug': '
-    cross-env DEBUG=r2:*
+    cross-env DEBUG=r2:* NODE_ENV=development
     npm run cli
   '
 
   'cli-debug-x': '
-    cross-env DEBUG=*
+    cross-env DEBUG=* NODE_ENV=development
     npm run cli
   '

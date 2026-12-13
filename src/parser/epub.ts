@@ -8,7 +8,7 @@
 import * as debug_ from "debug";
 import * as fs from "fs";
 import { imageSize } from "image-size";
-import { ISize } from "image-size/dist/types/interface";
+import type { ISize } from "image-size/dist/esm/types/interface";
 import * as path from "path";
 import { URL } from "url";
 import * as xmldom from "@xmldom/xmldom";

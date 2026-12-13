@@ -11,3 +11,6 @@ tsconfigs/*
 
 src/*
 test/*
+
+.vera
+.flox

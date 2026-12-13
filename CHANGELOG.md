@@ -1,10 +1,29 @@
 # Next
 
 Git diff:
-* https://github.com/readium/r2-shared-js/compare/v1.0.85...develop
+* https://github.com/readium/r2-shared-js/compare/v1.0.86...develop
 
 Changes:
 * TODO
+
+# 1.0.86
+
+> Build environment: NodeJS `26.15.0`, NPM `12.2.3`
+
+Changes:
+* NPM package updates
+* Added deprecation notice in README
+* First NPM staged package publishing with provenance attestation from GitHub Actions workflow
+
+Git revision info:
+* https://unpkg.com/r2-shared-js@1.0.86/dist/gitrev.json
+* https://github.com/edrlab/r2-shared-js-dist/blob/v1.0.86/dist/gitrev.json
+
+Git commit history:
+* https://github.com/readium/r2-shared-js/commits/v1.0.86`
+
+Git diff:
+* https://github.com/readium/r2-shared-js/compare/v1.0.85...v1.0.86
 
 # 1.0.85
 
