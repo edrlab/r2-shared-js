@@ -1,6 +1,6 @@
 {
   "name": "r2-shared-js",
-  "version": "1.0.86",
+  "version": "1.0.87",
   "description": "Readium 2 'shared' for NodeJS (TypeScript)",
   "keywords": [
     "readium",
@@ -52,7 +52,7 @@
     "image-size": "^2.3.0",
     "mime-types": "^3.0.2",
     "moment": "^2.31.0",
-    "r2-lcp-js": "^1.0.45",
+    "r2-lcp-js": "^1.0.46",
     "r2-utils-js": "^1.0.44",
     "slugify": "^1.6.9",
     "ta-json-x": "^2.5.3",
@@ -84,6 +84,7 @@
     "mkdirp": "^3.0.1",
     "prettier": "^3.10.2",
     "rimraf": "^6.1.4",
+    "taze": "^21.3.0",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "^5.9.3"

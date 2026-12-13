@@ -3,9 +3,9 @@
 # https://docs.npmjs.com/staged-publishing
 #
 
-#GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v1.0.86" develop -m "release tag v1.0.86" && git push --tags origin develop && git --no-pager tag --list --format='%(refname)   %(taggerdate)'
+#GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v1.0.87" develop -m "release tag v1.0.87" && git push --tags origin develop && git --no-pager tag --list --format='%(refname)   %(taggerdate)'
 
-#git tag -d v1.0.86 && git push origin :refs/tags/v1.0.86
+#git tag -d v1.0.87 && git push origin :refs/tags/v1.0.87
 
 name: Publish Package
 

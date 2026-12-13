@@ -1,10 +1,27 @@
 # Next
 
 Git diff:
-* https://github.com/readium/r2-shared-js/compare/v1.0.86...develop
+* https://github.com/readium/r2-shared-js/compare/v1.0.87...develop
 
 Changes:
 * TODO
+
+# 1.0.87
+
+> Build environment: NodeJS `26.15.0`, NPM `12.2.3`
+
+Changes:
+* NPM package Taze in devDependencies
+
+Git revision info:
+* https://unpkg.com/r2-shared-js@1.0.87/dist/gitrev.json
+* https://github.com/edrlab/r2-shared-js-dist/blob/v1.0.87/dist/gitrev.json
+
+Git commit history:
+* https://github.com/readium/r2-shared-js/commits/v1.0.87`
+
+Git diff:
+* https://github.com/readium/r2-shared-js/compare/v1.0.86...v1.0.87
 
 # 1.0.86
 
