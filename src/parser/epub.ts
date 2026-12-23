@@ -321,6 +321,11 @@ export async function EpubParsePromise(filePath: string): Promise<Publication> {
 
     const opf = await getOpf(zip, rootfilePathDecoded, rootfile.Path);
 
+    if (!opf.Spine) {
+        // eslint-disable-next-line @typescript-eslint/prefer-promise-reject-errors
+        return Promise.reject("EPUB OPF is missing a spine element");
+    }
+
     // const epubVersion = getEpubVersion(rootfile, opf);
 
     addLanguage(publication, opf);
@@ -356,7 +361,7 @@ export async function EpubParsePromise(filePath: string): Promise<Publication> {
     if (!publication.TOC || !publication.TOC.length) {
 
         let ncx: NCX | undefined;
-        if (opf.Manifest && opf.Spine.Toc) {
+        if (opf.Manifest && opf.Spine?.Toc) {
             const ncxManItem = opf.Manifest.find((manifestItem) => {
                 return manifestItem.ID === opf.Spine.Toc;
             });
